@@ -1,0 +1,59 @@
+{
+  "name": "yaptap",
+  "version": "1.0.0",
+  "description": "Local voice dictation for Claude Code: press Space on an empty prompt and speak. Bring your own speech-to-text model.",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "backendUrl": {
+      "type": "string",
+      "title": "Backend URL",
+      "description": "HTTP speech-to-text backend. Empty uses http://127.0.0.1:8766/.",
+      "required": false,
+      "default": "http://127.0.0.1:8766/"
+    },
+    "backendCommand": {
+      "type": "string",
+      "title": "Backend command",
+      "description": "Command backend, run with sh -c. When set, it replaces the HTTP backend URL.",
+      "required": false,
+      "default": ""
+    },
+    "startCommand": {
+      "type": "string",
+      "title": "Start command",
+      "description": "Starts the HTTP backend when it does not answer. Empty uses start.sh in the yaptap data folder, if present.",
+      "required": false,
+      "default": ""
+    },
+    "recorder": {
+      "type": "string",
+      "title": "Recorder command",
+      "description": "Writes raw 16 kHz mono 16-bit PCM to stdout until it gets SIGTERM. Empty uses ffmpeg with the system default microphone.",
+      "required": false,
+      "default": ""
+    },
+    "autoSubmit": {
+      "type": "boolean",
+      "title": "Auto-submit on \"enter\"",
+      "description": "When on, a closing \"enter\" followed by one second of no new words sends the prompt. A misheard \"enter\" sends the prompt as heard.",
+      "required": false,
+      "default": false
+    },
+    "micIcon": {
+      "type": "string",
+      "title": "Microphone icon",
+      "description": "Icon on the mic button: a Nerd Font glyph, or the word mic.",
+      "options": ["nerd-font", "text"],
+      "required": false,
+      "default": "nerd-font"
+    },
+    "debugLog": {
+      "type": "string",
+      "title": "Debug log file",
+      "description": "Absolute path for a debug log. Empty writes no log. The log holds the dictated words.",
+      "required": false,
+      "default": ""
+    }
+  }
+}

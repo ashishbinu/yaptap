@@ -1,0 +1,13 @@
+{
+  "name": "yaptap",
+  "owner": {
+    "name": "yaptap contributors"
+  },
+  "plugins": [
+    {
+      "name": "yaptap",
+      "source": "./",
+      "description": "Local voice dictation for Claude Code. Bring your own speech-to-text model."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+model/
+venv/
+*.log
+.DS_Store
+.claude-plugin/types/
+__pycache__/

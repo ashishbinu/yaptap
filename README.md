@@ -2,6 +2,8 @@
 
 **Tap Space. Yap. The words appear in your Claude Code prompt.**
 
+![Dictating a prompt: gray words appear live, then turn normal](docs/demo.gif)
+
 Local voice dictation for Claude Code. Live text, your own speech-to-text model. With the reference backend, audio stays on your machine.
 
 ## Install
